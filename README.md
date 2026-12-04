@@ -2,6 +2,9 @@
 
 A GNOME Shell 48 extension that simplifies the Quick Settings menu by hiding selected built-in controls and status icons.
 
+<img width="502" height="444" alt="image" src="https://github.com/user-attachments/assets/39982a23-2f26-4597-a0e4-408cbdea34af" />
+
+
 ## Features
 
 - Hide the Airplane Mode, Power Mode and Night Light buttons.
