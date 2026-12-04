@@ -1,49 +1,33 @@
-# Wobbo GNOME Extensions
+# Wobbo Quick Settings v1.0
 
-Two independent extensions for GNOME Shell 48, designed for Debian and Raspberry Pi OS with GNOME.
+A GNOME Shell 48 extension that simplifies the Quick Settings menu by hiding selected built-in controls and status icons.
 
-## Wobbo Calendar Layout v1.0
-
-- Two-column calendar and notification layout.
-- Reorder cards with drag and drop.
-- Open GNOME Calendar on the selected date.
-- Preserve the aspect ratio of media artwork.
-- Automatic menu resizing and scrolling.
-
-[Download ZIP](wobbo-calendar-layout@wobbo.org-v1.0.zip)
-
-## Wobbo Quick Settings v1.0
+## Features
 
 - Hide the Airplane Mode, Power Mode and Night Light buttons.
-- Hide the airplane and night-light status icons.
-- Leave the underlying GNOME settings and functionality unchanged.
-
-[Download ZIP](wobbo-quick-settings@wobbo.org.zip)
+- Hide the airplane and night-light status icons in the top panel.
+- No changes to hardware, services, power profiles or dconf settings.
+- Restore native visibility when the extension is disabled.
+- Leave the calendar and notification menu unchanged.
 
 ## Installation
 
-Download the desired ZIP file and run the corresponding command from the download directory:
+Download `wobbo-quick-settings@wobbo.org.zip` and run the following command from the download directory:
 
 ```bash
-gnome-extensions install --force wobbo-calendar-layout@wobbo.org-v1.0.zip
 gnome-extensions install --force wobbo-quick-settings@wobbo.org.zip
 ```
 
-Log out and back in, then enable the installed extension(s) using the Extensions app or the following commands:
+Log out and back in, then enable the extension:
 
 ```bash
-gnome-extensions enable wobbo-calendar-layout@wobbo.org
 gnome-extensions enable wobbo-quick-settings@wobbo.org
 ```
 
-Each extension can be installed and enabled independently.
-
 ## Compatibility
 
-- GNOME Shell 48
-- Debian 13 (Trixie) and Raspberry Pi OS with GNOME
-- Other GNOME Shell versions are not listed as supported.
+GNOME Shell 48. Other Shell versions are not declared as supported.
 
 ## License
 
-See the original license information included in the extensions.
+GPL-3.0-or-later, as declared in the extension source.
