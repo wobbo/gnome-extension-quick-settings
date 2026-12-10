@@ -18,7 +18,8 @@ A GNOME Shell 48 extension that simplifies the Quick Settings menu by hiding sel
 Download `wobbo-quick-settings@wobbo.org.zip` and run the following command from the download directory:
 
 ```bash
-gnome-extensions install --force wobbo-quick-settings@wobbo.org.zip
+wget https://github.com/wobbo/gnome-extension-quick-settings/releases/download/v1.0/wobbo-quick-settings@wobbo.org-v1.0.zip
+gnome-extensions install --force wobbo-quick-settings@wobbo.org-v1.0.zip
 ```
 
 Log out and back in, then enable the extension:
